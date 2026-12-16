@@ -15,7 +15,7 @@ mvn clean install
 #### To run:
 
 ```text
-java --add-opens java.base/java.net=ALL-UNNAMED --add-opens java.base/sun.net.www.protocol.https=ALL-UNNAMED --add-opens java.base/sun.net.www.protocol.http=ALL-UNNAMED -jar .\target\auscope-portal-api-6.11.0-SNAPSHOT.war
+java --add-opens java.base/java.net=ALL-UNNAMED --add-opens java.base/sun.net.www.protocol.https=ALL-UNNAMED --add-opens java.base/sun.net.www.protocol.http=ALL-UNNAMED -jar .\target\auscope-portal-api-6.12.0-SNAPSHOT.war
 ```
 
 NB: Use forward slashes in the `.war` file path on Linux.
